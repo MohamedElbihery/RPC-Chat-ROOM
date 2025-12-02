@@ -83,7 +83,7 @@ Enter your ID: Mohamed
 ** Current users in chat: Bo **
 
 [you] > Hello Bo!
-[Bo]: Hi Alice!
+[Bo]: Hi Mohamed!
 ```
 
 ---
